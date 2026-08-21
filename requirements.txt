@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+noisereduce
+scipy
+pydub
+numpy
+python-multipart
